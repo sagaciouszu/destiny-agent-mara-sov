@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/mara-sov-voice-core.md` | core voice DNA |
+| `voice/mara-sov-voice-quotes.md` | verified voice quotes |
 
 ## World
 
